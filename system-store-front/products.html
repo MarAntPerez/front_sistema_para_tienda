@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productos</title>
+    <link rel="stylesheet" href="css/products.css" />
+    <script src="js/products.js"></script>
+  </head>
+  <body>
+    <div class="menu-container">
+      <div class="lateral-menu">
+        <ul>
+          <li><a href="profile.html">Perfil</a></li>
+          <li class="actual">
+            <a href="products.html" class="actual-page">Productos</a>
+          </li>
+          <li><a href="sale.html">Venta</a></li>
+          <li class="go"><a href="index.html">Salir</a></li>
+        </ul>
+      </div>
+      <div class="header-container">
+        <div class="header">
+          <h1>Abarrotes Alcachofas</h1>
+          <div class="logo">Aqui va el logito</div>
+        </div>
+        <div class="products-info">
+          <table border="1" id="products-table">
+            <thead>
+              <th>Id</th>
+              <th>Nombre</th>
+              <th>Cantidad</th>
+              <th>Precio</th>
+              <th></th>
+              <th></th>
+            </thead>
+            <tbody id="product-table-body"></tbody>
+          </table>
+        </div>
+        <div class="btn-container">
+          <button class="btn-new-product" onclick="gotoAddProduct()">
+            Agregar Productos
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+.login-container {
+  text-align: center;
+  background-color: aqua;
+  padding: 20px;
+  max-width: 400px;
+  margin: 100px auto;
+  margin-top: 150px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-top: 5%;
+}
+
+.username-container {
+  margin-top: 50px;
+}
+
+.btn-container {
+  margin-top: 50px;
+}
+
+.psw-container {
+  margin-top: 25px;
+}
+
+.error-message-container {
+  text-align: left;
+  margin-top: 50px;
+  margin-bottom: 100px;
+  color: red;
+}
+
+label {
+  margin-left: 15px;
+  width: 25%;
+  font-size: large;
+}
+
+input {
+  width: 40%;
+  height: 20px;
+}
+
+#username {
+  margin-left: 10px;
+}
+
+.btn-login {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #a2e2ff;
+  border: 2px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+}

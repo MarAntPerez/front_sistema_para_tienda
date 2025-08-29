@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modificar Producto</title>
+    <link rel="stylesheet" href="../css/update.css" />
+    <script src="../js/update.js"></script>
+  </head>
+  <body>
+    <div class="menu-container">
+      <div class="lateral-menu">
+        <ul>
+          <li><a href="../profile.html">Perfil</a></li>
+          <li class="actual">
+            <a href="../products.html" class="actual-page">Productos</a>
+          </li>
+          <li><a href="../sale.html">Venta</a></li>
+          <li class="go"><a href="../index.html">Salir</a></li>
+        </ul>
+      </div>
+      <div class="header-container">
+        <div class="header">
+          <h1>Abarrotes Alcachofas</h1>
+          <div class="logo">Aqui va el logito</div>
+        </div>
+        <div class="product-info">
+          <p class="first-p">
+            <strong>Id del producto: <label id="product-id"></label></strong>
+          </p>
+          <p>
+            <strong
+              >Nombre del producto: <label id="product-name"></label
+            ></strong>
+          </p>
+          <p>
+            <strong
+              >Cantidad actual: <label id="product-amount"></label
+            ></strong>
+          </p>
+          <p>
+            <strong>Precio actual: <label id="product-price"></label></strong>
+          </p>
+          <div class="amount-update-container">
+            <p><strong>Cantidad:</strong></p>
+            <input
+              type="number"
+              id="new-amount"
+              placeholder="Ingrese la cantidad"
+              step="1"
+              min="0"
+            />
+          </div>
+          <div class="price-update-container">
+            <p><strong>Precio:</strong></p>
+            <input
+              type="number"
+              id="new-price"
+              placeholder="Ingrese el precio"
+            />
+          </div>
+          <p>
+            <i
+              >Nota: La cantidad que ingrese sera sumada a la cantidad
+              existente.
+            </i>
+          </p>
+        </div>
+        <div class="btn-container">
+          <button class="btn-update-product" onclick="verifyData()">
+            Aceptar
+          </button>
+          <button class="btn-cancel" onclick="backProductsWindow()">
+            Cancelar
+          </button>
+        </div>
+        <div class="error-message-container">
+          <label
+            for="error-message"
+            class="error-message"
+            id="error-message"
+          ></label>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

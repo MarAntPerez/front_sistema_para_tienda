@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/sale.css" />
+    <script src="js/sale.js"></script>
+  </head>
+  <body>
+    <div class="menu-container">
+      <div class="lateral-menu">
+        <ul>
+          <li><a href="profile.html">Perfil</a></li>
+          <li>
+            <a href="products.html">Productos</a>
+          </li>
+          <li class="actual">
+            <a href="sale.html" class="actual-page">Venta</a>
+          </li>
+          <li class="go"><a href="index.html">Salir</a></li>
+        </ul>
+      </div>
+      <div class="header-container">
+        <div class="header">
+          <h1>Abarrotes Alcachofas</h1>
+          <div class="logo">Aqui va el logito</div>
+        </div>
+        <div class="find-container">
+          <div class="autocomplete">
+            <input
+              type="text"
+              placeholder="Nombre o ID del Producto"
+              id="find-input"
+              onkeyup="complete()"
+            />
+            <div id="autocomplete-list" class="autocomplete-items"></div>
+          </div>
+          <button class="btn-find" onclick="addProduct()">Agregar</button>
+        </div>
+        <div class="products-info">
+          <table border="1" id="products-table">
+            <thead>
+              <th>Id</th>
+              <th>Nombre</th>
+              <th>Cantidad</th>
+              <th>Precio</th>
+              <th></th>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="btn-container">
+          <button class="btn-accept" id="btn-accept" onclick="acceptSale()">
+            Aceptar
+          </button>
+          <button class="btn-cancel" id="btn-cancel" onclick="goBack()">
+            Cancelar
+          </button>
+        </div>
+        <div class="total-sale-container">
+          <p id="total-sale">Total: $0</p>
+        </div>
+        <div class="error-message-container">
+          <p class="error-message" id="error-message"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

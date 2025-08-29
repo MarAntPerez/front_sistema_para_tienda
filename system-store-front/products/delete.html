@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eliminar producto</title>
+    <link rel="stylesheet" href="../css/delete.css" />
+    <script src="../js/delete.js"></script>
+  </head>
+  <body>
+    <div class="menu-container">
+      <div class="lateral-menu">
+        <ul>
+          <li><a href="../profile.html">Perfil</a></li>
+          <li class="actual">
+            <a href="../products.html" class="actual-page">Productos</a>
+          </li>
+          <li><a href="../sale.html">Venta</a></li>
+          <li class="go"><a href="../index.html">Salir</a></li>
+        </ul>
+      </div>
+      <div class="header-container">
+        <div class="header">
+          <h1>Abarrotes Alcachofas</h1>
+          <div class="logo">Aqui va el logito</div>
+        </div>
+        <div class="product-info">
+          <p class="first-p">
+            <strong
+              >Id del producto: <label for="product-id" id="product-id"></label
+            ></strong>
+          </p>
+          <p>
+            <strong
+              >Nombre del producto:
+              <label for="product-name" id="product-name"></label
+            ></strong>
+          </p>
+          <p>
+            <strong
+              >Cantidad actual:
+              <label for="product-amount" id="product-amount"></label
+            ></strong>
+          </p>
+          <div class="delete-container">
+            <p><strong>Cantidad a Eliminar: </strong></p>
+            <input
+              type="number"
+              id="delete-amount"
+              placeholder="Ingrese la cantidad a eliminar"
+              step="1"
+              min="0"
+            />
+          </div>
+        </div>
+        <div class="btn-container">
+          <button class="btn-delete-product" onclick="deleteProduct()">
+            Aceptar
+          </button>
+          <button class="btn-cancel" onclick="backProductsWindow()">
+            Cancelar
+          </button>
+        </div>
+        <div class="error-message-container">
+          <label
+            for="error-message"
+            class="error-message"
+            id="error-message"
+          ></label>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
